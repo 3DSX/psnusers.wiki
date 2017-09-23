@@ -1,1 +1,1 @@
-Welcome to the psnusers wiki! See the about this project on the Get-Started
+Welcome to the psnusers wiki! See the about this project on the Get Started page
